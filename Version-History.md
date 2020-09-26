@@ -1,4 +1,4 @@
-# Version 1.1.33.0 (upcoming)
+# Version 1.1.33.0
 
 ## New
 
