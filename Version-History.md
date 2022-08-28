@@ -9,7 +9,7 @@
 * Fixed an issue when using `DefaultDynamicLinqCustomTypeProvider`. In cases when `Assembly` from current `AppDomain` can't be reflected (reflection calls like `GetTypes()` fail with `ReflectionTypeLoadException`) the provider was failing and could crush the application. Now `DefaultDynamicLinqCustomTypeProvider` silently eats these exceptions.
 * Fixed a way how Dynamic Linq was parsing `new()` expressions. 
 
-  Previously expressions of form `new (it.Foo, it.Bar)` where parsed into `NewExpressions` + `MemberInitExpression` expressions:
+  Previously expressions of form `new (it.Foo, it.Bar)` were parsed into `NewExpressions` + `MemberInitExpression` expressions:
 
     ``` csharp
     // C# equivalent 
