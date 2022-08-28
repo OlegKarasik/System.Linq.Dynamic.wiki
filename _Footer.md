@@ -1,1 +1,1 @@
-Copyright 2019 Aleh Karasik
+Copyright 2022 Oleg Karasik
